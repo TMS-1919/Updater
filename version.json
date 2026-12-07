@@ -11,14 +11,14 @@
             "system": "HL",
             "mcu": "Master",
             "version": "1.0.3",
-            "date": "2026-12-04",
+            "date": "2026-12-07",
             "file": "HL_Master_V1_0_3.bin"
         },
         {
             "system": "HL",
             "mcu": "Slave",
             "version": "1.0.3",
-            "date": "2026-12-04",
+            "date": "2026-12-07",
             "file": "HL_Slave_V1_0_3.bin"
         }
     ]
